@@ -46,7 +46,17 @@ al. is in `baselines/ddpm_shang/`.
 
 ## Installation
 
-Linux with an NVIDIA GPU (the paper used A100 40 GB). Requires Python 3.11 or newer, `git`, and `curl`.
+Linux (or WSL2 on Windows) with an NVIDIA GPU, Python 3.11 or newer, `git`, `curl`, and `make`. The paper used one
+A100 40 GB per run. GPU memory needed:
+
+| Part | GPU memory |
+|---|---|
+| Trained methods (DR-DSN, GANs, H-SMAE, SummDiff, DDPM, discriminative references), LLMVS training | 8 GB |
+| Qwen2.5-VL-7B, LLaVA-OneVision-7B (bf16) | 24 GB |
+| Qwen2.5-VL-32B (4-bit), LLMVS embeddings (LLaVA-1.5-7B and Llama-2-13B-chat) | 40 GB |
+| VideoXum evaluation (VTSUM-BLIP) | 16 GB |
+
+The evaluator, the checkpoint rules and every analysis script run on CPU.
 
 ```bash
 make setup          # .venv with the pinned dependencies
@@ -57,7 +67,8 @@ make assets         # model weights and VideoXum data (Llama-2-13B-chat is gated
 make check          # gate: the evaluator reproduces the oracle F1 anchors of TVSum and SumMe
 ```
 
-`make all` runs these steps in order.
+`make all` runs these steps in order. If torch reports `libcudart.so: cannot open shared object file` on a GPU
+node, run `source scripts/cuda_env.sh` first; it puts the NVIDIA libraries bundled in the venv on `LD_LIBRARY_PATH`.
 
 ## Data
 
@@ -104,6 +115,7 @@ analysis/             analyses behind the tables and figures of the paper
 configs/              splits, declared checkpoint rules, published reference values
 literature_search/    queries, criteria, screened records, and search scripts
 docs/                 reproduction guide
+scripts/              CUDA library helper for GPU nodes
 ```
 
 ## Citation
