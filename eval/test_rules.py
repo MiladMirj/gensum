@@ -79,4 +79,4 @@ if __name__ == "__main__":
         print(f"[md] rules vs SumForge ({a.sumforge}): {cases} random cases, max |difference| {worst:.2e}, "
               f"same chosen epoch in every case -> {'PASS' if ok else 'FAIL'}")
         sys.exit(0 if ok else 1)
-    print(f"[md] rules vs SumForge: source not found at {a.sumforge}; only the test cases were checked")
+    print("[md] rules: no reference implementation given (--sumforge or SUMFORGE_SRC); only the test cases were checked")
