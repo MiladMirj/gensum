@@ -1,0 +1,239 @@
+{
+ "first_ids": {
+  "OpenAlex": 1889,
+  "arXiv": 297,
+  "CVF": 37
+ },
+ "first_dupes": 842,
+ "wid_ids": {
+  "IEEE Xplore": 5621,
+  "Scopus": 1211,
+  "re-run": 172
+ },
+ "wid_unique": 4120,
+ "wid_in_first": 826,
+ "wid_ieee_off_fields": 2827,
+ "wid_dupes": 2884,
+ "screened": {
+  "first": 1381,
+  "widened": 467
+ },
+ "ta": {
+  "first": {
+   "exclude": 1001,
+   "not decided": 195,
+   "include": 157,
+   "adjacent": 28
+  },
+  "widened": {
+   "exclude": 418,
+   "include": 29,
+   "adjacent": 15,
+   "duplicate": 3,
+   "not decided": 2
+  }
+ },
+ "ta_excl": {
+  "first": {
+   "E1": 450,
+   "E6": 49,
+   "E3": 72,
+   "E2": 355,
+   "E5": 32,
+   "E4": 31,
+   "E7": 12
+  },
+  "widened": {
+   "E1": 181,
+   "E6": 21,
+   "E3": 7,
+   "E2": 94,
+   "E7": 11,
+   "E8": 95,
+   "E4": 8,
+   "E5": 1
+  }
+ },
+ "after_screening": {
+  "first|full text (undecided)": 195,
+  "first|full text": 106,
+  "first|in survey": 43,
+  "first|other version": 8,
+  "widen|full text": 31,
+  "other|full text": 1
+ },
+ "ft_final": {
+  "first|full text (undecided)|exclude": 145,
+  "first|full text|include": 52,
+  "first|full text (undecided)|include": 28,
+  "first|full text (undecided)|in survey": 10,
+  "first|full text|added to survey": 18,
+  "first|full text|adjacent": 2,
+  "first|full text (undecided)|not retrieved": 5,
+  "first|full text|exclude": 32,
+  "first|full text|not retrieved": 2,
+  "first|full text (undecided)|other version": 1,
+  "first|full text (undecided)|added to survey": 5,
+  "first|full text (undecided)|adjacent": 1,
+  "widen|full text|include": 9,
+  "widen|full text|exclude": 18,
+  "widen|full text|added to survey": 3,
+  "widen|full text|not retrieved": 1,
+  "other|full text|exclude": 1
+ },
+ "ft_excl": {
+  "E2": 81,
+  "E6": 42,
+  "E7": 24,
+  "E1": 29,
+  "E8": 16,
+  "E5": 3,
+  "E4": 1
+ },
+ "ft_excl_by": {
+  "first|full text (undecided)|E2": 61,
+  "first|full text (undecided)|E6": 40,
+  "first|full text (undecided)|E7": 15,
+  "first|full text (undecided)|E1": 18,
+  "first|full text (undecided)|E8": 8,
+  "first|full text (undecided)|E5": 2,
+  "first|full text|E7": 5,
+  "first|full text (undecided)|E4": 1,
+  "first|full text|E1": 5,
+  "first|full text|E2": 16,
+  "first|full text|E8": 4,
+  "first|full text|E5": 1,
+  "first|full text|E6": 1,
+  "widen|full text|E2": 4,
+  "widen|full text|E1": 6,
+  "widen|full text|E8": 4,
+  "widen|full text|E7": 4,
+  "other|full text|E6": 1
+ },
+ "final": {
+  "exclude": 1616,
+  "include": 89,
+  "in survey": 51,
+  "adjacent": 46,
+  "added to survey": 26,
+  "not retrieved": 8,
+  "other version": 13
+ },
+ "flow": {
+  "screened": 1848,
+  "ta_excluded": 1419,
+  "ta_excluded_by": {
+   "E1": 631,
+   "E2": 449,
+   "E3": 79,
+   "E4": 39,
+   "E5": 33,
+   "E6": 70,
+   "E7": 23,
+   "E8": 95
+  },
+  "ta_adjacent": 43,
+  "ta_duplicates": 3,
+  "passed": 383,
+  "passed_by": {
+   "first|not decided": 195,
+   "first|include": 157,
+   "widened|include": 29,
+   "widened|not decided": 2
+  },
+  "versions": 10,
+  "sought": 373,
+  "not_retrieved": 8,
+  "assessed": 365,
+  "ft_excluded": 197,
+  "ft_excluded_by": {
+   "E1": 29,
+   "E2": 83,
+   "E4": 1,
+   "E5": 3,
+   "E6": 41,
+   "E7": 24,
+   "E8": 16
+  },
+  "ft_adjacent": 3,
+  "in_survey": 50,
+  "added": 26,
+  "new": 89,
+  "new_by": {
+   "first": 52,
+   "first/undecided": 28,
+   "widened": 9
+  },
+  "kept_after_screening_exclusion": [
+   "R1229"
+  ],
+  "check": 0,
+  "tpl": {
+   "excluded_total": 1465,
+   "excluded_by_tool_checked": 1029,
+   "excluded_by_author": 436,
+   "sought": 383,
+   "not_retrieved": 8,
+   "assessed": 375,
+   "versions_of_excluded": 2,
+   "versions_of_included": 8,
+   "reports_excluded": 202,
+   "studies_included": 166,
+   "reports_included": 174
+  }
+ },
+ "new_includes": 89,
+ "in_survey": [
+  "abbasi2024reinforcement",
+  "apostolidis2019sumgansl",
+  "apostolidis2020sumganaae",
+  "apostolidis_ac-sum-gan_2021",
+  "argaw_scaling_2024",
+  "barbara2025prompts",
+  "cagliero2025detecting",
+  "cai_weakly-supervised_2018",
+  "chen2024personalized",
+  "chu2026has",
+  "du2025novel",
+  "fu2019attentive",
+  "gunuganti_unsupervised_2024",
+  "guo2026agentic",
+  "he_unsupervised_2019",
+  "hu2023generative",
+  "hua2025v2xum",
+  "islam2024video",
+  "ji2020avs",
+  "kim2025summdiff",
+  "kudo2023challenging",
+  "lan2021recurrent",
+  "lee_video_2025",
+  "li2023sspvs",
+  "li2025spivg",
+  "li_unsupervised_2024",
+  "liang2022caan",
+  "lin2024videoxum",
+  "liu2026kcvr",
+  "liu2026semanticguided",
+  "mahasseni_unsupervised_2017",
+  "mei2024ubiss",
+  "minaidi_self-attention_2023",
+  "narasimhan_clip-it_2021",
+  "nazir2026clipsum",
+  "palaskar2019multimodal",
+  "pennec2025integrating",
+  "pennec2025minimal",
+  "shang_video_2025",
+  "sugihara2024language",
+  "tariq2026vastsum",
+  "wu2025context",
+  "xu2023learning",
+  "xu_hybrid_2025",
+  "you2026cut",
+  "yu2021vision",
+  "yu_unsupervised_2024",
+  "yuan_unsupervised_2020",
+  "zhang2023vognet",
+  "zhang2026contrastiveadv",
+  "zhao_reconstructive_2021"
+ ]
+}

@@ -1,0 +1,167 @@
+[
+ {
+  "train": [
+   "video_1",
+   "video_3",
+   "video_5",
+   "video_6",
+   "video_8",
+   "video_10",
+   "video_11",
+   "video_12",
+   "video_13",
+   "video_14",
+   "video_15",
+   "video_17",
+   "video_18",
+   "video_19",
+   "video_20",
+   "video_22",
+   "video_23",
+   "video_24"
+  ],
+  "val": [
+   "video_2",
+   "video_7"
+  ],
+  "test": [
+   "video_16",
+   "video_21",
+   "video_25",
+   "video_4",
+   "video_9"
+  ]
+ },
+ {
+  "train": [
+   "video_1",
+   "video_2",
+   "video_3",
+   "video_5",
+   "video_6",
+   "video_8",
+   "video_9",
+   "video_10",
+   "video_11",
+   "video_12",
+   "video_13",
+   "video_14",
+   "video_16",
+   "video_17",
+   "video_19",
+   "video_21",
+   "video_23",
+   "video_25"
+  ],
+  "val": [
+   "video_22",
+   "video_24"
+  ],
+  "test": [
+   "video_15",
+   "video_18",
+   "video_20",
+   "video_4",
+   "video_7"
+  ]
+ },
+ {
+  "train": [
+   "video_1",
+   "video_2",
+   "video_3",
+   "video_4",
+   "video_5",
+   "video_6",
+   "video_11",
+   "video_12",
+   "video_14",
+   "video_15",
+   "video_16",
+   "video_17",
+   "video_18",
+   "video_20",
+   "video_21",
+   "video_22",
+   "video_24",
+   "video_25"
+  ],
+  "val": [
+   "video_7",
+   "video_8"
+  ],
+  "test": [
+   "video_10",
+   "video_13",
+   "video_19",
+   "video_23",
+   "video_9"
+  ]
+ },
+ {
+  "train": [
+   "video_3",
+   "video_4",
+   "video_5",
+   "video_6",
+   "video_7",
+   "video_8",
+   "video_9",
+   "video_11",
+   "video_12",
+   "video_15",
+   "video_16",
+   "video_17",
+   "video_19",
+   "video_20",
+   "video_21",
+   "video_22",
+   "video_23",
+   "video_24"
+  ],
+  "val": [
+   "video_2",
+   "video_10"
+  ],
+  "test": [
+   "video_1",
+   "video_13",
+   "video_14",
+   "video_18",
+   "video_25"
+  ]
+ },
+ {
+  "train": [
+   "video_1",
+   "video_2",
+   "video_4",
+   "video_5",
+   "video_6",
+   "video_7",
+   "video_9",
+   "video_10",
+   "video_12",
+   "video_13",
+   "video_14",
+   "video_16",
+   "video_17",
+   "video_18",
+   "video_19",
+   "video_20",
+   "video_21",
+   "video_23"
+  ],
+  "val": [
+   "video_3",
+   "video_8"
+  ],
+  "test": [
+   "video_11",
+   "video_15",
+   "video_22",
+   "video_24",
+   "video_25"
+  ]
+ }
+]

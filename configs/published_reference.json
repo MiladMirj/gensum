@@ -1,0 +1,80 @@
+{
+ "_about": "Numbers reported in the original papers (canonical setting), used by eval/collect.py for the reproduction check. They are compared with the run that follows the UPSTREAM protocol as closely as possible (collect with --score_norm none; *_besttest = upstream test-set checkpoint selection). tau/rho are compared on TVSum only (the unified evaluator computes them against the 20 TVSum annotators). Differences of a few F1 points are expected from split and seed differences; the check flags |delta| > 3 F1 or > 0.03 tau/rho for a closer look, not as an error.",
+ "dr_dsn": {
+  "source": "Zhou et al., AAAI 2018, Table 1 (DR-DSN, unsupervised)",
+  "summe": {
+   "f1": 41.4
+  },
+  "tvsum": {
+   "f1": 57.6
+  }
+ },
+ "sum_gan_aae": {
+  "source": "Apostolidis et al., MMM 2020, Table 2 (5 random splits)",
+  "summe": {
+   "f1": 48.9
+  },
+  "tvsum": {
+   "f1": 58.3
+  }
+ },
+ "h_smae_besttest": {
+  "source": "Xu et al., TCSVT 2025, Table II (best test epoch, as in the released code)",
+  "summe": {
+   "f1": 59.1
+  },
+  "tvsum": {
+   "f1": 62.8
+  }
+ },
+ "ddpm_shang": {
+  "source": "Shang et al., AAAI 2025, Tables 1 and 3 (canonical)",
+  "summe": {
+   "f1": 58.7
+  },
+  "tvsum": {
+   "f1": 64.8,
+   "kendall_tau": 0.179,
+   "spearman_rho": 0.238
+  }
+ },
+ "summdiff": {
+  "source": "Kim et al., ICCV 2025, Table 2 (5-fold CV, not our random splits)",
+  "tvsum": {
+   "kendall_tau": 0.195,
+   "spearman_rho": 0.255
+  }
+ },
+ "llmvs_besttest": {
+  "source": "Lee et al., CVPR 2025, Table 1 (authors' embeddings; ours are regenerated)",
+  "tvsum": {
+   "kendall_tau": 0.211,
+   "spearman_rho": 0.275
+  }
+ },
+ "llm_direct": {
+  "source": "Lee et al., CVPR 2025, Table 1, zero-shot 'LLM' row",
+  "tvsum": {
+   "kendall_tau": 0.051,
+   "spearman_rho": 0.056
+  }
+ },
+ "ac_sum_gan": {
+  "source": "Apostolidis et al., TCSVT 2021, Table III (5 random splits; epoch chosen on training logs, sigma chosen per split by the TEST F-score)",
+  "summe": {
+   "f1": 50.8
+  },
+  "tvsum": {
+   "f1": 60.6
+  }
+ },
+ "ac_sum_gan_trainsel": {
+  "source": "Apostolidis et al., TCSVT 2021, Table III (5 random splits; epoch chosen on training logs, sigma chosen per split by the TEST F-score)",
+  "summe": {
+   "f1": 50.8
+  },
+  "tvsum": {
+   "f1": 60.6
+  }
+ }
+}
