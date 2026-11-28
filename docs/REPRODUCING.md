@@ -128,14 +128,14 @@ $PY analysis/fig_por_tau.py --style ijcv                     # Fig. 3
 
 | Paper | Produced by |
 |---|---|
-| Table 9, Table 16 (complete results) | `eval/collect.py` after `analysis/apply_rules.py` |
-| Table 10 (sampling) | `analysis/sampling_analysis.py` |
-| Table 11 (VideoXum) | `baselines/videoxum/run_vtsum_blip.sh`, `analysis/videoxum_structure.py`, `analysis/v2t_floors.py` |
-| Table 15 (MLLM ratings) | `analysis/mllm_rating_analysis.py` |
-| Table 17 (last epoch) | `eval/collect.py` on the `__pema` and `__final` predictions; other rules: `analysis/checkpoint_rules.py` |
-| Table 19 (paired comparisons) | `analysis/paired_bootstrap.py` |
-| Table 20 (early stopping) | `eval/collect.py` on the `__valpema` predictions |
-| Table 21 (synthetic coverage) | `analysis/coverage_synthetic.py` |
+| Table 8, Table 15 (complete results) | `eval/collect.py` after `analysis/apply_rules.py` |
+| Table 9 (sampling) | `analysis/sampling_analysis.py` |
+| Table 10 (VideoXum) | `baselines/videoxum/run_vtsum_blip.sh`, `analysis/videoxum_structure.py`, `analysis/v2t_floors.py` |
+| Table 14 (MLLM ratings) | `analysis/mllm_rating_analysis.py` |
+| Table 16 (last epoch) | `eval/collect.py` on the `__pema` and `__final` predictions; other rules: `analysis/checkpoint_rules.py` |
+| Table 18 (paired comparisons) | `analysis/paired_bootstrap.py` |
+| Table 19 (early stopping) | `eval/collect.py` on the `__valpema` predictions |
+| Table 20 (synthetic coverage) | `analysis/coverage_synthetic.py` |
 | Fig. 3 | `analysis/fig_por_tau.py` |
 | Appendix B notes | `analysis/ac_sum_gan_trainsel.py`, `analysis/csta_untrained.py`, `analysis/ddpm_diagnostics.py`, `analysis/own_evaluator_check.py` |
 
