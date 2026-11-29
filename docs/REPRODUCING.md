@@ -112,7 +112,7 @@ bash baselines/videoxum/run_vtsum_blip.sh                    # released VTSUM-BL
 PY=.venv/bin/python
 $PY eval/test_rules.py                                       # rule implementation checks
 $PY analysis/apply_rules.py --data_root $GSB_DATA_ROOT --repo .   # writes preds/<run>__{pema,valpema,final,oracle}
-for norm in minmax none; do                                  # Tables 9 and 16
+for norm in minmax none; do                                  # Tables 8 and 14
   $PY eval/collect.py --repo . --data_root $GSB_DATA_ROOT --score_norm $norm --preds_dir preds --out_name RESULTS_$norm
 done
 $PY analysis/paired_bootstrap.py --data_root $GSB_DATA_ROOT --repo . --score_norm none --out results/PAIRED_STATS.md
@@ -128,14 +128,14 @@ $PY analysis/fig_por_tau.py --style ijcv                     # Fig. 3
 
 | Paper | Produced by |
 |---|---|
-| Table 8, Table 15 (complete results) | `eval/collect.py` after `analysis/apply_rules.py` |
+| Table 8, Table 14 (complete results) | `eval/collect.py` after `analysis/apply_rules.py` |
 | Table 9 (sampling) | `analysis/sampling_analysis.py` |
 | Table 10 (VideoXum) | `baselines/videoxum/run_vtsum_blip.sh`, `analysis/videoxum_structure.py`, `analysis/v2t_floors.py` |
-| Table 14 (MLLM ratings) | `analysis/mllm_rating_analysis.py` |
-| Table 16 (last epoch) | `eval/collect.py` on the `__pema` and `__final` predictions; other rules: `analysis/checkpoint_rules.py` |
-| Table 18 (paired comparisons) | `analysis/paired_bootstrap.py` |
-| Table 19 (early stopping) | `eval/collect.py` on the `__valpema` predictions |
-| Table 20 (synthetic coverage) | `analysis/coverage_synthetic.py` |
+| Table 13 (MLLM ratings) | `analysis/mllm_rating_analysis.py` |
+| Table 15 (last epoch) | `eval/collect.py` on the `__pema` and `__final` predictions; other rules: `analysis/checkpoint_rules.py` |
+| Table 17 (paired comparisons) | `analysis/paired_bootstrap.py` |
+| Table 18 (early stopping) | `eval/collect.py` on the `__valpema` predictions |
+| Table 19 (synthetic coverage) | `analysis/coverage_synthetic.py` |
 | Fig. 3 | `analysis/fig_por_tau.py` |
 | Appendix B notes | `analysis/ac_sum_gan_trainsel.py`, `analysis/csta_untrained.py`, `analysis/ddpm_diagnostics.py`, `analysis/own_evaluator_check.py` |
 
