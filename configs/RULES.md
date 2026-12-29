@@ -157,7 +157,7 @@ Wording and presentation only; no rule, run or verdict changes.
   reference.
 - A verdict reached with p between 0.04 and 0.05 among the many uncorrected comparisons with random selection is called
   borderline in the text (our DDPM without warm start on SumMe, tau +0.066, p = 0.048).
-- Presentation: the main table reports `pema` for every method; the `val_pema` runs appear in an appendix table of
-  their own (last epoch, `pema`, `val_pema`, the paired same-run gain, the oracle bound), compared only within that
-  table. Spearman rho moves to the appendix for both datasets: on the `pema` rows of the main table it orders the
+- Presentation: the main table reports `pema` for every method; the `val_pema` runs appear in a table of their own in the
+  Online Resource (last epoch, `pema`, `val_pema`, the paired same-run gain, the oracle bound), compared only within that
+  table. Spearman rho moves to the Online Resource for both datasets: on the `pema` rows of the main table it orders the
   methods as tau does on TVSum, and on SumMe it swaps only PGL-SUM and VASNet, whose tau differs by 0.0005.

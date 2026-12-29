@@ -9,7 +9,7 @@ export GSB_DATA_ROOT=/path/to/datasets      # holds tvsum/, sumMe/, ActivityNet/
 
 Every training run is one method, one dataset (`tvsum` or `summe`) and one seed (`0`, `1`, `2`), over the five
 canonical splits of `configs/splits/`. The paper used one NVIDIA A100 40 GB per run; the run times are in
-Appendix B.6 of the paper. Keep the console output of each run (for example with `| tee`), since
+Table S6 (Online Resource 1 of the paper). Keep the console output of each run (for example with `| tee`), since
 `analysis/verify_training.py` reads the training logs.
 
 ## 0. Gate check
@@ -112,7 +112,7 @@ bash baselines/videoxum/run_vtsum_blip.sh                    # released VTSUM-BL
 PY=.venv/bin/python
 $PY eval/test_rules.py                                       # rule implementation checks
 $PY analysis/apply_rules.py --data_root $GSB_DATA_ROOT --repo .   # writes preds/<run>__{pema,valpema,final,oracle}
-for norm in minmax none; do                                  # Tables 8 and 14
+for norm in minmax none; do                                  # Tables 7 and S5
   $PY eval/collect.py --repo . --data_root $GSB_DATA_ROOT --score_norm $norm --preds_dir preds --out_name RESULTS_$norm
 done
 $PY analysis/paired_bootstrap.py --data_root $GSB_DATA_ROOT --repo . --score_norm none --out results/PAIRED_STATS.md
@@ -128,15 +128,15 @@ $PY analysis/fig_por_tau.py --style ijcv                     # Fig. 3
 
 | Paper | Produced by |
 |---|---|
-| Table 8, Table 14 (complete results) | `eval/collect.py` after `analysis/apply_rules.py` |
-| Table 9 (sampling) | `analysis/sampling_analysis.py` |
-| Table 10 (VideoXum) | `baselines/videoxum/run_vtsum_blip.sh`, `analysis/videoxum_structure.py`, `analysis/v2t_floors.py` |
-| Table 13 (MLLM ratings) | `analysis/mllm_rating_analysis.py` |
-| Table 15 (last epoch) | `eval/collect.py` on the `__pema` and `__final` predictions; other rules: `analysis/checkpoint_rules.py` |
-| Table 17 (paired comparisons) | `analysis/paired_bootstrap.py` |
-| Table 18 (early stopping) | `eval/collect.py` on the `__valpema` predictions |
-| Table 19 (synthetic coverage) | `analysis/coverage_synthetic.py` |
+| Table 7, Table S5 (complete results) | `eval/collect.py` after `analysis/apply_rules.py` |
+| Table 8 (sampling) | `analysis/sampling_analysis.py` |
+| Table 9 (VideoXum) | `baselines/videoxum/run_vtsum_blip.sh`, `analysis/videoxum_structure.py`, `analysis/v2t_floors.py` |
+| Table S4 (MLLM ratings) | `analysis/mllm_rating_analysis.py` |
+| Online Resource 1, Section S2.1 (last epoch) | `eval/collect.py` on the `__pema` and `__final` predictions; other rules: `analysis/checkpoint_rules.py` |
+| Table S7 (paired comparisons) | `analysis/paired_bootstrap.py` |
+| Table S8 (early stopping) | `eval/collect.py` on the `__valpema` predictions |
+| Table S9 (synthetic coverage) | `analysis/coverage_synthetic.py` |
 | Fig. 3 | `analysis/fig_por_tau.py` |
-| Appendix B notes | `analysis/ac_sum_gan_trainsel.py`, `analysis/csta_untrained.py`, `analysis/ddpm_diagnostics.py`, `analysis/own_evaluator_check.py` |
+| Online Resource 1, Section S2.5 (notes on each method) | `analysis/ac_sum_gan_trainsel.py`, `analysis/csta_untrained.py`, `analysis/ddpm_diagnostics.py`, `analysis/own_evaluator_check.py` |
 
 Each script has `--help` for its options.

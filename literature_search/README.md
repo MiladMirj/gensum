@@ -1,6 +1,6 @@
 # Literature search
 
-The systematic search behind the survey (Section 2.4 and Appendix C of the paper): the query strings, the number of
+The systematic search behind the survey (Section 2.4 and Section S3 of Online Resource 1 of the paper): the query strings, the number of
 records of each query, the decision and the reason for every record, and the notes of the full-text reading.
 
 | File | Content |
@@ -8,7 +8,7 @@ records of each query, the decision and the reason for every record, and the not
 | `QUERIES.md` | Query strings, search dates, and record counts of both rounds |
 | `CRITERIA.md` | Eligibility criteria (I, A, E1 to E8) |
 | `data/records.csv` | One row per screened record with its decisions (see below) |
-| `data/prisma_counts.json` | Counts of the PRISMA 2020 flow diagram (Fig. 4 of the paper) |
+| `data/prisma_counts.json` | Counts of the PRISMA 2020 flow diagram (Fig. S1 of Online Resource 1) |
 | `scripts/` | Search and merge scripts, and the PRISMA diagram |
 
 ## Rounds

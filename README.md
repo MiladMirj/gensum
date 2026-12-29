@@ -28,7 +28,7 @@ unified evaluator, three seeds (three prompts for the zero-shot models), and che
 (Fig. 3 of the paper). Gray band: range of the four discriminative references.*
 
 **The literature search.** `literature_search/` holds the query strings, the number of records of each query, the
-decision and the reason for every screened record, and the notes of the full-text reading (Appendix C of the paper).
+decision and the reason for every screened record, and the notes of the full-text reading (Section S3 of Online Resource 1 of the paper).
 
 ## Methods
 
