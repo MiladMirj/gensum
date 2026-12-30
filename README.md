@@ -105,6 +105,10 @@ bash baselines/run_method.sh dr_dsn tvsum 0                 # train and test one
 [`docs/REPRODUCING.md`](docs/REPRODUCING.md) lists every run of the paper, the zero-shot and VideoXum evaluations,
 and the script behind each table and figure.
 
+The frame scores of every method behind the tables are attached to the release
+[`v1.0-ijcv`](https://github.com/MiladMirj/gensum/releases/tag/v1.0-ijcv) (`gensum_frame_scores.tar.xz`, 40 MB);
+[`docs/PREDICTIONS.md`](docs/PREDICTIONS.md) describes their format and how to re-score them.
+
 ## Repository layout
 
 ```
@@ -114,7 +118,7 @@ third_party_patches/  patches and data links for the original repositories
 analysis/             analyses behind the tables and figures of the paper
 configs/              splits, declared checkpoint rules, published reference values
 literature_search/    queries, criteria, screened records, and search scripts
-docs/                 reproduction guide
+docs/                 reproduction guide and format of the released frame scores
 scripts/              CUDA library helper for GPU nodes
 ```
 
