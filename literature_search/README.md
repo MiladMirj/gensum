@@ -28,8 +28,9 @@ records of each query, the decision and the reason for every record, and the not
 | `search_round` | `first`, `widened` (second round), or a paper listed inside a proceedings-volume record |
 | `title`, `year`, `venue` | Bibliographic data |
 | `title_abstract_decision`, `title_abstract_criterion` | Screening on title and abstract: include, adjacent, exclude, not decided, duplicate; criterion code |
-| `after_screening` | What followed: already in the survey, other version of the same work, or read in full |
+| `after_screening` | What followed: already in the survey, other version of the same work, read in full, or (two records) judged from the abstract because the full text could not be retrieved |
 | `final_decision`, `final_criterion` | Final decision and criterion |
+| `role`, `output` | For the 166 eligible works: the role of generation (training signal, distributional predictor, output generator; Section 2.3 of the paper; methods whose generated text or images only condition the selection are outside the four roles, as in Section 6.2; the closest cases of Section 7 are marked) and the output (selection only, text only, text + selected frames) |
 | `survey_bibkey` | Citation key in the paper, for records the paper cites |
 | `note` | Reason for the decision, and notes of the full-text reading |
 
