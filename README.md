@@ -3,7 +3,7 @@
 Official code and literature-search data of the paper below.
 
 > **Paper:** *What Do Generative Video Summarizers Generate? A Critical Survey and a Unified Reproduction Study.*
-> Milad Mirjalili, Enrique Alegre Gutiérrez, Manuel Castejón Limas. University of León.
+> Milad Mirjalili, Enrique Alegre, Manuel Castejón Limas, Andrés Carofilis, Alicia Martínez-Mendoza.
 > A link to the preprint will be added here.
 
 ## Overview
@@ -127,7 +127,7 @@ scripts/              CUDA library helper for GPU nodes
 ```bibtex
 @article{mirjalili2026gensum,
   title   = {What Do Generative Video Summarizers Generate? A Critical Survey and a Unified Reproduction Study},
-  author  = {Mirjalili, Milad and Alegre Guti{\'e}rrez, Enrique and Castej{\'o}n Limas, Manuel},
+  author  = {Mirjalili, Milad and Alegre, Enrique and Castej{\'o}n Limas, Manuel and Carofilis, Andr{\'e}s and Mart{\'i}nez-Mendoza, Alicia},
   year    = {2026},
   note    = {Under review}
 }
